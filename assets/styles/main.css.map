@@ -1,0 +1,1 @@
+{"version":3,"sources":["header.scss","footer.scss","main.scss"],"names":[],"mappings":"AAAA;EACI;;;ACDJ;EACI;;;ACEJ;EACI","file":"main.css","sourcesContent":["header {\r\n    background-color: red;\r\n}","footer {\r\n    background-color: green;\r\n}","@use \"./header\";\r\n@use \"./footer\";\r\n\r\nmain {\r\n    background-color: blue;\r\n}"]}
